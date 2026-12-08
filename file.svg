@@ -1,0 +1,70 @@
+<svg width="100%" height="100%" viewBox="-1000 -1000 2000 2000" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Бесконечная сетка -->
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#30363d" stroke-width="1" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Бесконечный темный фон -->
+  <rect x="-2000" y="-2000" width="4000" height="4000" fill="#0d1117"/>
+  <rect x="-2000" y="-2000" width="4000" height="4000" fill="url(#grid)"/>
+
+  <!-- КАРТОЧКА (Центрирована по 0,0) -->
+  <g transform="translate(0, 0)">
+    
+    <!-- Подложка карточки -->
+    <rect x="-400" y="-220" width="800" height="440" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+
+    <!-- Заголовок -->
+    <text x="-360" y="-160" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="24">windows_activator_v1.5.4.zip</text>
+    
+    <!-- Метаданные -->
+    <text x="-360" y="-130" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" font-size="15">Size: 4.2 MB   ·   Format: ZIP   ·   Version: 1.5.4</text>
+
+    <!-- Разделитель -->
+    <line x1="-400" y1="-105" x2="400" y2="-105" stroke="#30363d" stroke-width="1"/>
+
+    <!-- Инструкция -->
+    <text x="-360" y="-65" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="16">How to install:</text>
+    
+    <text x="-360" y="-30" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" font-size="15">1. Download the archive using the button below.</text>
+    
+    <!-- Шаг 2 -->
+    <text x="-360" y="0" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" font-size="15">2. Extract it using the password:</text>
+    <rect x="-125" y="-17" width="56" height="24" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+    <text x="-97" y="0" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, monospace" font-weight="600" font-size="14" text-anchor="middle">2026</text>
+    
+    <!-- Шаг 3 -->
+    <text x="-360" y="30" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" font-size="15">3. Run</text>
+    <rect x="-295" y="13" width="92" height="24" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+    <text x="-249" y="30" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, monospace" font-weight="600" font-size="14" text-anchor="middle">setup.exe</text>
+    <text x="-192" y="30" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" font-size="15">and follow the instructions.</text>
+
+    <!-- КНОПКИ -->
+    <g transform="translate(-360, 70)">
+      
+      <!-- Кнопка Download -->
+      <a href="https://example.com/file.zip" target="_blank">
+        <g>
+          <rect width="220" height="40" rx="6" fill="#238636"/>
+          <rect x="0.5" y="0.5" width="219" height="39" rx="5.5" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+          <text x="110" y="25" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="14" text-anchor="middle">Download for Windows</text>
+        </g>
+      </a>
+
+      <!-- Кнопка Instruction -->
+      <a href="https://example.com/instructions" target="_blank">
+        <g transform="translate(236, 0)">
+          <rect width="140" height="40" rx="6" fill="#21262d"/>
+          <rect x="0.5" y="0.5" width="139" height="39" rx="5.5" fill="none" stroke="#30363d" stroke-width="1"/>
+          <text x="70" y="25" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="14" text-anchor="middle">Instruction</text>
+        </g>
+      </a>
+    </g>
+
+    <!-- Подвал -->
+    <text x="-360" y="150" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" font-size="13">100% Secure   ·   No Malware   ·   Scanned by 64 Antiviruses</text>
+
+  </g>
+</svg>
